@@ -1,5 +1,4 @@
 API:
-************
 ```r
 Webhook: [GET,POST] webhooks/{webhookId}
 WebhookWithAction: [GET,POST] webhooks/{webhookId}/{action}
