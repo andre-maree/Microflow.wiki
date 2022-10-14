@@ -29,6 +29,6 @@ This related to WebhookTimeoutSeconds. This indicates which steps to run if the 
 
 This can be set to have a list of webhook actions that maps to other steps to run for the specific action.
 
-### **StopOnWebhookFailed**
+### **StopOnWebhookTimeout**
 
 When this is set to true then the entire workflow will stop if the webhook times out.  
