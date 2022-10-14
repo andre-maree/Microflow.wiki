@@ -1,4 +1,4 @@
-## Properties:
+## Properties
 Each step has the following properties related to webhooks:
 
 - **EnableWebhook**: Set this to true to make the step wait for a reply HTTP call.
@@ -8,7 +8,7 @@ Each step has the following properties related to webhooks:
 - **WebhookSubStepsMapping**: This can be set to have a list of webhook actions that maps to other steps to run for the specific action.
 - **StopOnWebhookTimeout**: When this is set to true then the entire workflow will stop if the webhook times out. 
 ***
-## API:
+## API
 ```r
 Webhook: [GET,POST] webhooks/{webhookId}
 WebhookWithAction: [GET,POST] webhooks/{webhookId}/{action}
