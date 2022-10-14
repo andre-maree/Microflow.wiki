@@ -1,7 +1,7 @@
 ## Properties:
 Each step have the following properties related to webhooks:
 
-### **EnableWebhook**
+> **EnableWebhook**
 
 Set this to true to make the step wait for a reply HTTP call.
 
