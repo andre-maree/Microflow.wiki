@@ -1,6 +1,6 @@
 ## Overview
 
-Microflow webhooks can be set to control child steps to run based on the action that is received by the webhook reply. A webook can contain a list of actions, and each action can contain a list of sub-steps. The action can be any string, for example "approve" and "decline". The action is optional. A webhook can be spawned and replied to with no reply actions since the webhookId is the identifier for the webhook. A list of sub-steps can also be set for when a webhook times out using the SubStepsToRunForWebhookTimeout object.
+Microflow webhooks can be set to control child steps to run based on the action that is received by the webhook reply. A webook can contain a list of actions, and each action can contain a list of sub-steps. The action can be any string, for example "approve" and "decline". The action is optional. A webhook can be spawned and replied to with no reply actions since the webhookId is the identifier for the webhook. A list of sub-steps can also be set for when a webhook times out, by using the SubStepsToRunForWebhookTimeout object.
 
 ## API                   
 | Route                            | Method                              | Description |
