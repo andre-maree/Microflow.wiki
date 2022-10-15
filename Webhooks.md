@@ -14,5 +14,5 @@ Step properties related to webhooks:
 | ------------- | ------------------------------ | ----------- |
 | `webhooks/{webhookId}{action?}`      | `GET,POST`       | Reply URL of the webhook |
 
-`{webhookId}` : uniquely identifies the webhook
-`{action?}` : optional action associated to the wenhook                    
+* `{webhookId}` : uniquely identifies the webhook
+* `{action?}` : optional action associated with the webhook                    
