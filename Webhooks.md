@@ -1,12 +1,12 @@
 
 ## API
                     
-| Route | Method                    | Description |
-| ------------- | ------------------------------ | ----------- |
+| Route                            | Method                              | Description |
+| :------------------------------- | :---------------------------------- | :----------------------------- |
 | `webhooks/{webhookId}{action?}`      | `GET,POST`       | Reply URL of the webhook |
 
 * `{webhookId}` : Uniquely identifies the webhook and can be set before-, or be auto set during workflow runtime.
-* `{action?}` : Optional action associated with the webhook, this is set in the WebhookSubStepsMapping.
+* `{action?}` : Optional action associated with the webhook. This is set in the WebhookSubStepsMapping.
 
 ## Properties
 Step properties related to webhooks:
