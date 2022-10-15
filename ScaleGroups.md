@@ -4,8 +4,8 @@ Microflow scale groups can be set to control the maximum allowed concurrent step
 
 ## API                   
 | Route                            | Method                              | Description |
-| :------------------------------- | :---------------------------------- | :----------------------------- |
-| `scaleGroup/{scaleGroupId}/{maxInstanceCount}/{maxWaitSeconds:int?}`      | `GET,POST`       | Set the maximum instance count for the scale group |
+| :------------------------------- | :---------------------------------- | :------------------- |
+| `scaleGroup/{scaleGroupId}/{maxInstanceCount}/{maxWaitSeconds:int?}`      | `GET,POST` | Set the maximum instance count for the scale group |
 | `scaleGroup/{scaleGroupId}`      | `GET`       | Get the maximum instance count for the scale group |
 
 * `{scaleGroupId}` : Uniquely identifies the scale group and can be any string that identifies a resource.
