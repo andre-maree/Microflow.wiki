@@ -1,6 +1,6 @@
 ## ScaleGroups
 
-Microflow scale groups can be set to control the maximum allowed concurrent steps to execute at a time. This is to prevent that an external resource is overloaded with requests from Microflow. For example, if an external API is called, a scale group can be set to limit the concurrent calls that Microflow will make to the API. This can be done by setting the ScaleGroupId property of a step, and setting the ScaleGroupMaxConcurrentInstanceCount property for the scale group. When the maximum concurrent executing steps is reached, the subsequent steps will be queued and executed as soon as an executing step in the scale group completes.
+Microflow scale groups can be set to control the maximum allowed concurrent steps to execute at a time. This is to prevent that external resources is overloaded with requests from Microflow. For example, if an external API is called, a scale group can be set to limit the concurrent calls that Microflow will make to the API. This can be done by setting the ScaleGroupId property of a step, and setting the ScaleGroupMaxConcurrentInstanceCount property for the scale group by calling the scaleGroup API endpoint. When the maximum concurrent executing steps is reached, the subsequent steps will be queued and executed as soon as an executing step in the scale group completes.
 
 ## API                   
 | Route                            | Method                              | Description |
