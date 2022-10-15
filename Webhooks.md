@@ -8,9 +8,9 @@ Each step has the following properties related to webhooks:
 - **SubStepsToRunForWebhookTimeout**: This indicates which steps to run if the webhook receives no reply within the timespan set by WebhookTimeoutSeconds. If this is not set, then the normal workflow defined child steps will run.
 - **WebhookSubStepsMapping**: This can be set to have a list of webhook actions that maps to other steps to run for the specific action.
 
-## API 
-| Route | Method | Description |
-| ------------- | ------------------------------ |
-| webhooks/{webhookId}      | `GET,POST` | Get details of a webhook.|
-| webhooks/{webhookId}/{action}      | `GET,POST` | Get details of a webhook.|
-| getWebhooks/{workflowName}/{webhookId}/{stepNumber}/{instanceGuid?}      | `GET,POST` | Get details of a webhook.|
+## API
+                    
+| Route | Method                    | Description |
+| ------------- | ------------------------------ | ----------- |
+| `webhooks/{webhookId}`      | `GET,POST`       |  |
+                    
