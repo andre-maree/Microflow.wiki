@@ -10,6 +10,7 @@ Microflow scale groups can be set to control the maximum allowed concurrent step
 
 * `{scaleGroupId}` : Uniquely identifies the scale group and can be any string that identifies a resource.
 * `{maxInstanceCount}` : Maximum number of concurrent Microflow steps executing per scale group.
+* `{maxWaitSeconds:int?}` : This indicates how long to wait for a 200 OK result before returning a 202 accepted result.  
 
 ## Relevant Step Properties
 
