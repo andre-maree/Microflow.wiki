@@ -5,8 +5,8 @@
 | ------------- | ------------------------------ | ----------- |
 | `webhooks/{webhookId}{action?}`      | `GET,POST`       | Reply URL of the webhook |
 
-* `{webhookId}` : uniquely identifies the webhook and can be set before-, or be auto set during workflow runtime
-* `{action?}` : optional action associated with the webhook, this is set in the WebhookSubStepsMapping 
+* `{webhookId}` : Uniquely identifies the webhook and can be set before-, or be auto set during workflow runtime.
+* `{action?}` : Optional action associated with the webhook, this is set in the WebhookSubStepsMapping.
 
 ## Properties
 Step properties related to webhooks:
