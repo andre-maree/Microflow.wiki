@@ -12,5 +12,5 @@ Each step has the following properties related to webhooks:
                     
 | Route | Method                    | Description |
 | ------------- | ------------------------------ | ----------- |
-| `webhooks/{webhookId}`      | `GET,POST`       |  |
+| `webhooks/{webhookId}{action?}`      | `GET,POST`       | Reply URL of the webhook. |
                     
