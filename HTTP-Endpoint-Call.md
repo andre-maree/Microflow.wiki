@@ -1,4 +1,4 @@
-## Properties
+## Relevant Step Properties
 Step properties related to Http Callout:
 
 - **CalloutUrl**: This is the HTTP endpoint URL to call out to. This can be used as a call to a micro-service.
