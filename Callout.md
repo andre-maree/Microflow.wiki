@@ -1,5 +1,8 @@
+## Overview
+
+Call out to any HTTP endpoint by setting the Callout property.
+
 ## Relevant Step Properties
-Step properties related to Http Callout:
 
 - **CalloutUrl** `string` : This is the HTTP endpoint URL to call out to. This can be used as a call to a micro-service.
 - **IsHttpGet** `bool` : True or false to indicate HTTP POST or GET.
