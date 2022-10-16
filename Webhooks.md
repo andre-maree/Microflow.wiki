@@ -5,7 +5,7 @@ A webhook can be enabled for a step by setting EnableWebhook to true. The webhoo
 ## API                   
 | Route                            | Method                              | Description                    | HTTP Success Return Codes
 | :------------------------------- | :---------------------------------- | :----------------------------- | :----------------------------- |
-| `webhooks/{webhookId}{action?}`      | `GET``POST`       | Reply URL of the webhook                      | `200``202`
+| `webhooks/{webhookId}{action?}`      | `GET` `POST`       | Reply URL of the webhook                      | `200` `202`
 
 * `{webhookId}` : Uniquely identifies the webhook and can be set before-, or be auto set during workflow runtime.
 * `{action?}` : Optional action associated with the webhook. This is set in the WebhookSubStepsMapping.
