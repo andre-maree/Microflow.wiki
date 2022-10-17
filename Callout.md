@@ -4,6 +4,8 @@ Call out to any HTTP endpoint by setting the Callout property. A step can have b
 
 > The Callout will happen before the webhook is created, but will usually be within a second of each other. In the unlikely scenario where a reply is done before the webhook creation is complete, a 202 ACCEPTED response will be returned. The reply call should then be re-tried.
 
+Callout can be left empty and then the step will not call out but will still spawn a webhook if EnableWebhook is set to true. If Callout is empty and EnableWebhook is false, then the step will still complete and log but not do anything.
+
 ## Relevant Step Properties
 
 - **CalloutUrl** `string` : This is the HTTP endpoint URL to call out to. This can be used as a call to a micro-service.
