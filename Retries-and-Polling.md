@@ -29,7 +29,7 @@ Microflow will poll in these cases:
 3. When a workflow is starting but is paused.
 4. A step call-out can be set to poll by setting AsynchronousPollingEnabled to true. This is the 202 ACCEPTED pattern.
 
-Polling settings can be set in the local.settings.json file. This 1 set of polling settings is applicable to polling cases 1 to 3 and not to a step`s AsynchronousPollingEnabled property:
+Polling settings can be set in the local.settings.json file. This one set of polling settings is applicable to polling cases 1 to 3 but not to a step`s AsynchronousPollingEnabled property:
 
 ```json
 "PollingMaxHours": 240,
