@@ -16,5 +16,5 @@ A workflow can be started and then paused or stopped. The following commands can
 * `{workflowVersion}` : The version of the workflow.
 
 ## Relevant Step Properties
-- **WorkflowName** `string` : The name the uniquely identifies workflow with the version.
+- **WorkflowName** `string` : The name that uniquely identifies workflow with the version.
 - **WorkflowVersion** `string` : The version of the workflow.
