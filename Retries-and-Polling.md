@@ -25,8 +25,8 @@ public class RetryOptions
 Microflow will poll in these cases:
 
 1. When a workflow is paused during execution.
-2. When the maximum allowed concurrent count of a scale group is reached - poll to check if next step can execute.
-3. When a workflow is starting but is paused.
+2. When the maximum allowed concurrent count of a scale group is reached - polling to check if the next step can execute.
+3. When a workflow is started but is paused.
 4. A step call-out can be set to poll by setting AsynchronousPollingEnabled to true. This is the 202 ACCEPTED pattern.
 
 Polling settings can be set in the local.settings.json file. This one set of polling settings is applicable to polling cases 1 to 3 but not to a step`s AsynchronousPollingEnabled property:
