@@ -36,3 +36,6 @@ Polling settings can be set in the local.settings.json file. This 1 set of polli
 "PollingIntervalSeconds": 5,
 "PollingIntervalMaxSeconds": 15
 ```
+
+### Relevant Step Properties
+- **AsynchronousPollingEnabled** `bool` : If this is set to true, then the step call-out will poll for a result if it receives a 202 accepted reply.
