@@ -2,7 +2,7 @@
 
 Call out to any HTTP endpoint by setting the Callout property. A step can have both the Callout URL and EnableWebhook set. The Callout can pass the webhookId to the receiving endpoint.
 
-> The Callout will happen before the webhook is created, but will usually be within a second, and will return a 202 ACCEPTED response in this case.
+> The Callout will happen before the webhook is created, but will usually be within a second of each other. In the unlikely scenario where a reply is done before the webhook creation is complete, a 202 ACCEPTED response will be returned. The reply call should then be re-tried.
 
 ## Relevant Step Properties
 
