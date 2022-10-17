@@ -1,6 +1,6 @@
 ## Workflow Control
 
-A workflow can be started and then paused or stopped. The following commands can be set as {cmd} - pause, ready or stop. These are the applicable API calls:
+A workflow can be started and then paused or stopped. The following commands can be set as {cmd} - pause, ready or stop. A paused workflow can continue by calling the workflowControl endpoint with {cmd} set to "ready". These are the applicable API calls:
 
 ## API                   
 | Route                                                                     | Method | Description |
