@@ -27,7 +27,7 @@ Microflow will poll in these cases:
 1. When a workflow is paused during execution.
 2. When the maximum allowed concurrent count of a scale group is reached - poll to check if next step can execute.
 3. When a workflow is starting but is paused.
-4. A step can be set to poll by setting AsynchronousPollingEnabled to true. This is the 202 ACCEPTED pattern.
+4. A step call-out can be set to poll by setting AsynchronousPollingEnabled to true. This is the 202 ACCEPTED pattern.
 
 Polling settings can be set in the local.settings.json file. This 1 set of polling settings is applicable to polling cases 1 to 3 and not to a step`s AsynchronousPollingEnabled property:
 
