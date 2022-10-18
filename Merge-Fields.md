@@ -21,7 +21,7 @@ Everything in the workflow can be set to use merge fields. This makes it easy to
       "WaitForAllParents": true,
       "CalloutUrl": "{reqbin_post_url}",
       "CalloutTimeoutSeconds": "{reqbin_callout_seconds}",
-      ...
+      ..etc..
     }
   ]
 }
