@@ -1,6 +1,6 @@
 ## Workflow Merge Fields
 
-Everything in the workflow can be set to use merge fields. This makes it easy to change a property that is set to the same value in many steps. During the running of a workflow the merge field placeholders will be replaced by the values from the MergeFields object. Note that the placeholder uses { } to specify that it is a merge field placeholder.
+Everything in the workflow can be set to use merge fields. This makes it easy to change a property that is set to the same value in many steps. During the running of a workflow the merge field placeholders will be replaced by the values from the MergeFields object. Note that the placeholder uses { } to specify that it is a merge field placeholder. Workflow JSON extract with two merge fields set:
 
 ```json
 {
