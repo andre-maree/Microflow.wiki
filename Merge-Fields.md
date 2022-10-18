@@ -8,7 +8,7 @@ Everything in the workflow can be set to use merge fields. This makes it easy to
   "WorkflowVersion": "1.0",
   "MergeFields": {
     "reqbin_post_url": "https://reqbin.com/echo/post/json",
-    "reqbin_callout_seconds" : 30
+    "reqbin_callout_seconds" : "30"
   },
   "Steps": [
     {
