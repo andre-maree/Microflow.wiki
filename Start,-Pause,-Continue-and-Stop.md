@@ -10,7 +10,7 @@ A workflow can be started and then paused or stopped. The following commands can
 | `workflowControl/{cmd}/{workflowName}/{workflowVersion}` | `GET` | Pause, stop or continue one specific workflow |
 
 * `{workflowName}` : The name of the workflow.
-* `{instanceId?}` : The string id of the workflow orchestration. This can be set, or else left blank, and Microflow will create and create and return an instance guid.
+* `{instanceId?}` : The string id of the workflow orchestration. This can be set, or else left blank, and Microflow will create and return an instance guid.
 * `{globalKey}` : Workflows can be chained together by calling other workflows. A global guid can be set to tie all these workflows together, and then also be used to start, stop and pause by the global guid.
 * `{cmd}` : Pause, ready or stop.
 * `{workflowVersion}` : The version of the workflow.
