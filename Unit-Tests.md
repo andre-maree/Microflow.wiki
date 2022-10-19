@@ -1,6 +1,6 @@
 # Test1_WorkflowExecution
 
-The arrows represent a dependency between steps. There are no circular references, this will cause an endless loop.
+The arrows represent dependencies between steps. There are no circular references as this will cause an endless loop. Besides circular references, any type of step inter-relation is possible.
 
 ### GetStartedWorkflow
 Steps 2 and 3 will run parallel and step 4 will run once when 2 and 3 have completed.
