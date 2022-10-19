@@ -3,7 +3,7 @@
 There are no circular references, this will cause an endless loop.
 
 ### GetStartedWorkflow
-Step 2 and 3 will run parallel and step4 will run once when 2 and 3 have completed.
+Step 2 and 3 will run parallel and step 4 will run once when 2 and 3 have completed.
 
 ![image](https://user-images.githubusercontent.com/59568490/196803102-ff203f3c-5716-4357-8d4b-f7878f54abe8.png)
 
