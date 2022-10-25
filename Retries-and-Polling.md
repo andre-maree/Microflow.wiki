@@ -1,5 +1,5 @@
 ## Retries
-Microflow retries is an extension of Durable Function reties. A workflow has a default retry object that can be set. A step can override the default with it`s own retry object that is settable per step. Any steps with no retry object set will use the workflow default retry.
+Microflow retries is an extension of Durable Function retries. A workflow has a default retry object that can be set. A step can override the default with it`s own retry object that is settable per step. Any steps with no retry object set will use the workflow default retry.
 
 ### Relevant Workflow Properties
 
