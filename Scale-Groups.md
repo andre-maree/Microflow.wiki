@@ -5,17 +5,12 @@ Microflow scale groups can be set to control the maximum allowed concurrent step
 ## API                   
 | Route                                                                     | Method | Description |
 | :------------------------------------------------------------------------ | -- | ----- |
-| `scaleGroup/{scaleGroupId}/{maxInstanceCount}/{maxWaitSeconds:int?}`      | `GET,POST` | Set the maximum instance count for the scale group |
+| `scaleGroup/{scaleGroupId}/{maxWaitSeconds:int?}`      | `GET,POST` | Set the maximum instance count for the scale group |
 | `scaleGroup/{scaleGroupId}`                                               | `GET`      | Get the maximum instance count for the scale group |
 
 * `{scaleGroupId}` : Uniquely identifies the scale group and can be any string.
-* `{maxInstanceCount}` : Maximum number of concurrent Microflow steps executing per scale group.
 * `{maxWaitSeconds:int?}` : This indicates how long to wait for a 200 OK result before returning a 202 accepted result.  
-
-## Relevant Step Properties
-
-- **ScaleGroupId** `string` : Uniquely identifies the scale group and can be any string that identifies a resource. 
-- **ScaleGrouState** `ScaleGrouState` : see object below:
+* `ScaleGroupState` : see POST object below:
 ```csharp
 public class ScaleGroupState
 {
@@ -24,4 +19,8 @@ public class ScaleGroupState
     public int PollingIntervalMaxSeconds { get; set; }
     public int PollingMaxHours { get; set; }
 }
-```            
+```  
+
+## Relevant Step Properties
+
+- **ScaleGroupId** `string` : Uniquely identifies the scale group and can be any string that identifies a resource.           
