@@ -14,4 +14,14 @@ Microflow scale groups can be set to control the maximum allowed concurrent step
 
 ## Relevant Step Properties
 
-- **ScaleGroupId** `string` : Uniquely identifies the scale group and can be any string that identifies a resource.             
+- **ScaleGroupId** `string` : Uniquely identifies the scale group and can be any string that identifies a resource. 
+- **ScaleGrouState** `ScaleGrouState` : see object below:
+```csharp
+public class ScaleGroupState
+{
+    public int ScaleGroupMaxConcurrentInstanceCount { get; set; }
+    public int PollingIntervalSeconds { get; set; }
+    public int PollingIntervalMaxSeconds { get; set; }
+    public int PollingMaxHours { get; set; }
+}
+```            
