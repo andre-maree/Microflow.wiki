@@ -46,8 +46,7 @@ public static List<Step> CreateTestWorkflow_Complex1()
 Test that scalegroups are working by running a workflow that will run 10 steps in parallel.
 
 ### MaxInstanceCountForScaleGroupTo10
-// create a workflow with parent step 1, two child steps 2 and 3, 2 with five children and 3 with five children,
-// and step 14 as the child of the ten children of 2 and 3
+Create a workflow with parent step 1, two child steps 2 and 3, 2 with five children and 3 with five children, and step 14 as the child of the ten children of 2 and 3
 
 ![image](https://user-images.githubusercontent.com/59568490/196803102-ff203f3c-5716-4357-8d4b-f7878f54abe8.png)
 ```csharp
