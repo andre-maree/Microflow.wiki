@@ -92,5 +92,5 @@ public static List<Step> CreateTestWorkflow_10StepsParallel()
 
 ### MaxInstanceCountForScaleGroupTo1
 
-This creates the same workflow that has 10 parallel steps as above in MaxInstanceCountForScaleGroupTo10, but now the scale group max instance count is set to 1. The 10 steps that ran in parallel in MaxInstanceCountForScaleGroupTo10, will now run only 1 at a time. This test proves scale groups are working.
+This creates the same workflow that has 10 parallel steps as above in MaxInstanceCountForScaleGroupTo10, but now the scale group max instance count is set to 1. The 10 steps that ran in parallel in MaxInstanceCountForScaleGroupTo10, will now run only 1 at a time. This test proves that scale groups are working.
 
