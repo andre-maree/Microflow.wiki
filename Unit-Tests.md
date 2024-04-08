@@ -41,3 +41,28 @@ public static List<Step> CreateTestWorkflow_Complex1()
     return steps;
 }
 ```
+# Test4_ScaleGroups
+
+Test that scalegroups are working by running a workflow that will run 10 steps in parallel.
+
+### MaxInstanceCountForScaleGroupTo10
+// create a workflow with parent step 1, two child steps 2 and 3, 2 with five children and 3 with five children,
+// and step 14 as the child of the ten children of 2 and 3
+
+![image](https://user-images.githubusercontent.com/59568490/196803102-ff203f3c-5716-4357-8d4b-f7878f54abe8.png)
+```csharp
+public static List<Step> CreateTestWorkflow_10StepsParallel()
+{
+    List<Step> steps = WorkflowManager.CreateSteps(14, 1, "{default_post_url}");
+
+    steps.StepNumber(1).AddSubSteps(steps.StepNumber(2), steps.StepNumber(3));
+    steps.StepNumber(2).AddSubSteps(steps.StepNumber(4), steps.StepNumber(5), steps.StepNumber(6), steps.StepNumber(7), steps.StepNumber(8));
+    steps.StepNumber(3).AddSubSteps(steps.StepNumber(9), steps.StepNumber(10), steps.StepNumber(11), steps.StepNumber(12), steps.StepNumber(13));
+    // 2 groups of 5 parallel steps = 10 parallel steps
+    steps.StepNumber(14).AddParentSteps(steps.StepNumber(4), steps.StepNumber(5), steps.StepNumber(6), steps.StepNumber(7), steps.StepNumber(8), steps.StepNumber(9), steps.StepNumber(10), steps.StepNumber(11), steps.StepNumber(12), steps.StepNumber(13));
+
+    return steps;
+}
+```
+
+### 
